@@ -32,6 +32,6 @@ public class AuthController {
                 passwordEncoder.matches(password, existingUser.get().getPassword())){
             return jwtUtil.generateToken(username);
         }
-        throw new RuntimeException("Invalid username or password")
+        throw new RuntimeException("Invalid username or password");
     }
 }
