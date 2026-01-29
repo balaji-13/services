@@ -25,6 +25,11 @@ public class UserController {
         return ResponseEntity.ok(userService.getUserByID(userID));
     }
 
+    @GetMapping("/findByName/{username}")
+    public ResponseEntity<User> findUserByUsername(@PathVariable String username){
+        return ResponseEntity.ok(userService.getUserByName(username));
+    }
+
     @GetMapping("/allUsers")
     public ResponseEntity<List<User>> findAllUsers(){
         return ResponseEntity.ok(userService.getAllUsers());

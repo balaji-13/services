@@ -35,6 +35,14 @@ public class UserServiceImpl implements UserService{
     }
 
     @Override
+    public User getUserByName(String username) {
+        Optional<User> user = userRepository.findUserByUserName(username);
+        if(user.isPresent())
+            return user.get();
+        throw new UserNotFoundException("User not found");
+    }
+
+    @Override
     public List<User> getAllUsers() {
         return userRepository.findAll();
     }

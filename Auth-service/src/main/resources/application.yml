@@ -19,3 +19,6 @@ spring:
 
 server:
   port: 8081
+
+jwt:
+  secret: n9d8YkPq8xQ4KzFv5ZlZ0Xk9D6q3C5UuP1B6h4R9m7A=
