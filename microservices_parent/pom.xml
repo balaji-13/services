@@ -21,6 +21,8 @@
   <modules>
       <module>Auth-service</module>
       <module>User-service</module>
+      <module>Order-service</module>
+      <module>Gateway-service</module>
   </modules>
 
   <dependencyManagement>

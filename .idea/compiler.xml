@@ -8,8 +8,9 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="Auth-service" />
+        <module name="Gateway-service" />
       </profile>
-      <profile name="Annotation profile for User-service" enabled="true">
+      <profile name="Annotation profile for Order-service" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
@@ -17,12 +18,15 @@
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
         </processorPath>
         <module name="User-service" />
+        <module name="Order-service" />
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="Auth-service" options="-parameters" />
+      <module name="Gateway-service" options="-parameters" />
+      <module name="Order-service" options="-parameters" />
       <module name="User-service" options="-parameters" />
     </option>
   </component>
